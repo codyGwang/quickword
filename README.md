@@ -1,5 +1,14 @@
 # QuickWord
 
-오프라인 영한사전 PWA. 현재 v0.2 배포 준비 중.
+아이폰 홈 화면에 설치할 수 있는 오프라인 영한사전 PWA.
 
-GitHub Pages: Settings → Pages → Deploy from a branch → main / (root).
+현재 v0.2: 테스트용 영어 단어 44개, 자동완성, 발음, 검색 기록, 단어장, 클립보드 붙여넣기, 다크 모드.
+
+## 배포
+Settings → Pages → Deploy from a branch → main / (root) → Save.
+Safari에서 배포 주소를 열고 공유 → 홈 화면에 추가.
+오프라인 준비 완료 표시 후 비행기 모드에서 검색을 시험하세요.
+검색 기록 및 단어장은 기기 저장소에 보관되며 브라우저 데이터 삭제 시 사라질 수 있습니다.
+발음의 오프라인 지원 여부는 기기 음성에 따라 다릅니다.
+
+사전 데이터 확장과 실제 iOS 테스트는 아직 남아 있습니다.
