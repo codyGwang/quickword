@@ -1,14 +1,11 @@
-# QuickWord
+# QuickWord v0.3
 
-아이폰 홈 화면에 설치할 수 있는 오프라인 영한사전 PWA.
+오프라인 영한사전 PWA · 48,037개 표제어.
 
-현재 v0.2: 테스트용 영어 단어 44개, 자동완성, 발음, 검색 기록, 단어장, 클립보드 붙여넣기, 다크 모드.
+- 영한사전 원본: [Open English-Korean Dictionary](https://github.com/jhseo1211/open-english-korean-dict), CC BY-SA 4.0. [출처 및 라이선스](DATA-LICENSE.txt)
+- 기존 44개 단어 유지 및 일부 뜻 보완. 원본에 부정확한 번역이 있을 수 있습니다.
+- 자동완성 이진 검색, 규칙 기반 기본형 후보, 발음, 기록 및 단어장.
+- HTTPS GitHub Pages에서 최초 로딩 및 오프라인 캐시 완료 후 사용. 아이폰 저장소 삭제 시 재다운로드 필요.
+- 실제 iOS 동작 검증은 별도 필요.
 
-## 배포
-Settings → Pages → Deploy from a branch → main / (root) → Save.
-Safari에서 배포 주소를 열고 공유 → 홈 화면에 추가.
-오프라인 준비 완료 표시 후 비행기 모드에서 검색을 시험하세요.
-검색 기록 및 단어장은 기기 저장소에 보관되며 브라우저 데이터 삭제 시 사라질 수 있습니다.
-발음의 오프라인 지원 여부는 기기 음성에 따라 다릅니다.
-
-사전 데이터 확장과 실제 iOS 테스트는 아직 남아 있습니다.
+배포 주소: https://codygwang.github.io/quickword/
